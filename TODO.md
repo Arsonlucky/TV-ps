@@ -30,3 +30,10 @@ Setup tab
 - add button of  wifi setup, device setup, billing setup
 
 Wifi setup
+- checkbox for option and switch conetivity using router or hotspot
+- if hotspot ssid box need to input and pasword then hit save button, but if not have any change the hotspot ssid and pasword will use default
+- if router checkbox choosed the ssid will transform to dropdown as wifi available nearby. Then input passwords and save button to make switch connections
+
+Device setup
+- on this tab add (+) button for adding device. 
+- when (+) button pressed popup form. Like devices name, ip address, mac address then save button to save the device as registered device. 
