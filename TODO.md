@@ -1,6 +1,25 @@
-# TODO: Fix ESP32 STA Mode Switching Issue
+# TODO: For ESP32 board
 
-- [x] Change main.cpp to include "wifi_config_esp32.h" instead of "wifi_config.h" for ESP32 compatibility.
-- [x] Unify config file to "/wifi_config.txt" in wifi_config_esp32.cpp and read mode, ssid, password, apSsid, apPassword from it.
-- [x] Modify setup_wifi_ota() to handle mode switching: for "router", try STA connection; if fails, start AP. Remove redundant try_connect_sta() call.
-- [x] Ensure WiFi.disconnect() before switching modes.
+- make esp32 as master
+- use seperate files for esp32 like wifi_config32, web_interface32 
+- use wifi config for standart configuration wifi for esp32 
+- use web_ interface for all configuration of webserver on esp32. 
+- use modern ui for interface
+- use littlefs for save portability update configuration
+
+Add thia logic for webserver
+- on homepage or main index of webserver is will be show tabs. Device, billing, setup, update
+
+This is for device tab
+
+- devices tab is for homepage. On this tab will be show the list of registered device with horizontally format from. Device name, status, timer input,  start and pause button, stop button, countdown time, and bill button
+- device name : name of device
+- status : for information of device with dot color, red is disconnect or error, yellow is standby,  green is running, blue ready for billed
+- timer input : dropdown option from 1 hour until 5 hour
+- start and pause button : button for start and pause
+- stop button : button for stop running timer then make bill button enable
+- countdown time : if dropdown timer setted the time will be show in here then if start button pressed, time coundown will start and pause if stop timer is reset
+- bill button : if status ready for bill. Bill button will active and when it pressed will have pop up and count the timer and cost of payment and additional cost then hit save to save log to billing tab
+
+This is for billing tab
+- on billing tab 
