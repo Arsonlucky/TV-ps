@@ -22,4 +22,11 @@ This is for device tab
 - bill button : if status ready for bill. Bill button will active and when it pressed will have pop up and count the timer and cost of payment and additional cost then hit save to save log to billing tab
 
 This is for billing tab
-- on billing tab 
+- on billing tab that will be as history bill log what already saved from device before in 2 days maksimum. 
+- list of bill history is date/time, device name, duration, additional cost, and total payment
+- in above of history list add total income sum from all total payment in 24hours
+
+Setup tab
+- add button of  wifi setup, device setup, billing setup
+
+Wifi setup
