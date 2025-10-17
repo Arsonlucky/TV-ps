@@ -37,3 +37,12 @@ Wifi setup
 Device setup
 - on this tab add (+) button for adding device. 
 - when (+) button pressed popup form. Like devices name, ip address, mac address then save button to save the device as registered device. 
+- show list info of the device after saved on this tabs. 
+
+Billing setup
+- for setup billing per hour cost. Not countin minute. All is fix per hours as timer setted in device tab
+
+Update tab
+- for upload update firmware by ota
+
+
